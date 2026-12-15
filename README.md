@@ -5,7 +5,7 @@ vanilla JavaScript** - no framework, no build step, no TypeScript. Designed for 
 tasting menus, bistros and wine bars.
 
 **Live demo:** https://sorelle.jawadiftikhar.com/
-**Download / source:** https://github.com/jawadiftikhar-dev/sorelle-24-restaurant-template
+**Download / source:** https://github.com/jawadcraft/sorelle-24-restaurant-template
 
 If you are searching for a *free restaurant website template*, a *Bootstrap 5 restaurant
 theme*, or an *open source HTML CSS website to download*, this is it - clone it, keep the
