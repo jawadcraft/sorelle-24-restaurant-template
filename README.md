@@ -1,5 +1,8 @@
 # SORELLE 24 - free restaurant website template
 
+[![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/sorelle-24-restaurant-template/archive/refs/heads/main.zip)
+Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/sorelle-24-restaurant-template).
+
 A complete, multipage restaurant website template built with **HTML, CSS, Bootstrap 5 and
 vanilla JavaScript** - no framework, no build step, no TypeScript. Designed for fine dining,
 tasting menus, bistros and wine bars.
